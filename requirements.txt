@@ -1,0 +1,6 @@
+jieba>=0.42.1
+snownlp>=0.9.9
+requests>=2.31.0
+jupyter>=1.0.0
+notebook>=7.0.0
+python-pptx>=1.0.0

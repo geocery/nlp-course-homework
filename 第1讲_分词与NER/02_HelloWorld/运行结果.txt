@@ -1,0 +1,6 @@
+﻿Hello World. Hello '费裕鑫'
+------------------------------------------------
+Python 版本 : 3.14.6
+解释器路径 : C:\Users\x1822\anaconda3\python.exe
+操作系统   : Windows 11
+
