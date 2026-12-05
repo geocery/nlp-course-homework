@@ -1,0 +1,52 @@
+@prefix ex: <http://example.org/sanguo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:曹操 a ex:人物 ;
+    rdfs:label "曹操"@zh ;
+    ex:势力 "魏"@zh ;
+    ex:敌对 ex:刘备,
+        ex:周瑜,
+        ex:孙权 .
+
+ex:刘备 a ex:人物 ;
+    rdfs:label "刘备"@zh ;
+    ex:势力 "蜀"@zh ;
+    ex:君臣 ex:关羽,
+        ex:张飞,
+        ex:诸葛亮,
+        ex:赵云 ;
+    ex:盟友 ex:孙权 ;
+    ex:结义兄弟 ex:关羽,
+        ex:张飞 .
+
+ex:周瑜 a ex:人物 ;
+    rdfs:label "周瑜"@zh ;
+    ex:势力 "吴"@zh ;
+    ex:对手 ex:诸葛亮 .
+
+ex:诸葛亮 a ex:人物 ;
+    rdfs:label "诸葛亮"@zh ;
+    ex:势力 "蜀"@zh ;
+    ex:同僚 ex:关羽,
+        ex:张飞,
+        ex:赵云 ;
+    ex:盟友 ex:孙权 .
+
+ex:赵云 a ex:人物 ;
+    rdfs:label "赵云"@zh ;
+    ex:势力 "蜀"@zh .
+
+ex:关羽 a ex:人物 ;
+    rdfs:label "关羽"@zh ;
+    ex:势力 "蜀"@zh ;
+    ex:结义兄弟 ex:张飞 .
+
+ex:孙权 a ex:人物 ;
+    rdfs:label "孙权"@zh ;
+    ex:势力 "吴"@zh ;
+    ex:君臣 ex:周瑜 .
+
+ex:张飞 a ex:人物 ;
+    rdfs:label "张飞"@zh ;
+    ex:势力 "蜀"@zh .
+
