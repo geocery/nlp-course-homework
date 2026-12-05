@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>黄旭华高频词Top15</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#fff;
+            font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+  #c{width:100vw;height:100vh}
+</style></head>
+<body><div id="c"></div>
+<script src="echarts.min.js"></script>
+<script>
+  var chart = echarts.init(document.getElementById('c'), null, {renderer:'canvas'});
+  var option = {"title": {"text": "黄旭华传记 · 高频词 Top15", "subtext": "jieba 分词 + 停用词过滤（共 692 个词种）", "left": "center", "textStyle": {"fontSize": 22}}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}}, "grid": {"left": 110, "right": 90, "top": 90, "bottom": 40}, "xAxis": {"type": "value", "name": "出现次数"}, "yAxis": {"type": "category", "data": ["思想", "科学", "第一代", "访谈", "工程", "技术", "研制", "我国", "专业", "院士", "小组", "成长", "工作", "核潜艇", "黄旭华"], "axisLabel": {"fontSize": 14}}, "visualMap": {"show": false, "categories": ["人物", "事业与成就", "荣誉与身份", "机构与团队", "记录与访谈"], "inRange": {"color": ["#1f3b73", "#d35400", "#b8336a", "#2f8f83", "#8e8e8e"]}}, "series": [{"type": "bar", "data": [{"value": 7, "itemStyle": {"color": "#8e8e8e"}}, {"value": 8, "itemStyle": {"color": "#8e8e8e"}}, {"value": 8, "itemStyle": {"color": "#d35400"}}, {"value": 10, "itemStyle": {"color": "#8e8e8e"}}, {"value": 11, "itemStyle": {"color": "#d35400"}}, {"value": 12, "itemStyle": {"color": "#d35400"}}, {"value": 12, "itemStyle": {"color": "#d35400"}}, {"value": 12, "itemStyle": {"color": "#8e8e8e"}}, {"value": 13, "itemStyle": {"color": "#8e8e8e"}}, {"value": 13, "itemStyle": {"color": "#b8336a"}}, {"value": 14, "itemStyle": {"color": "#2f8f83"}}, {"value": 15, "itemStyle": {"color": "#8e8e8e"}}, {"value": 17, "itemStyle": {"color": "#8e8e8e"}}, {"value": 32, "itemStyle": {"color": "#d35400"}}, {"value": 53, "itemStyle": {"color": "#1f3b73"}}], "barWidth": "62%", "label": {"show": true, "position": "right", "fontWeight": "bold"}, "itemStyle": {"borderRadius": [0, 6, 6, 0]}}]};
+  option.animation = false;          // 关掉入场动画，保证导出静态图/截图稳定
+  chart.setOption(option);
+  window.addEventListener('resize', function(){chart.resize();});
+</script></body></html>

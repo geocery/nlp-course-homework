@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>叙事重心迁移</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#fff;
+            font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+  #c{width:100vw;height:100vh}
+</style></head>
+<body><div id="c"></div>
+<script src="echarts.min.js"></script>
+<script>
+  var chart = echarts.init(document.getElementById('c'), null, {renderer:'canvas'});
+  var option = {"title": {"text": "叙事重心迁移：四个篇章里的关键词热度", "subtext": "按自然段四等分（各段约 760–1290 字）", "left": "center", "textStyle": {"fontSize": 22}}, "tooltip": {"trigger": "axis"}, "legend": {"bottom": 8, "icon": "roundRect"}, "grid": {"left": 60, "right": 40, "top": 95, "bottom": 70}, "xAxis": {"type": "category", "data": ["开篇", "成长", "攻坚", "收束"], "boundaryGap": false, "axisLabel": {"fontSize": 14}}, "yAxis": {"type": "value", "name": "出现次数"}, "series": [{"name": "黄旭华", "type": "line", "smooth": true, "symbolSize": 8, "areaStyle": {"opacity": 0.12}, "data": [11, 20, 14, 14]}, {"name": "核潜艇", "type": "line", "smooth": true, "symbolSize": 8, "areaStyle": {"opacity": 0.12}, "data": [20, 0, 2, 10]}, {"name": "院士", "type": "line", "smooth": true, "symbolSize": 8, "areaStyle": {"opacity": 0.12}, "data": [3, 9, 1, 0]}, {"name": "研制", "type": "line", "smooth": true, "symbolSize": 8, "areaStyle": {"opacity": 0.12}, "data": [5, 0, 1, 6]}, {"name": "科学", "type": "line", "smooth": true, "symbolSize": 8, "areaStyle": {"opacity": 0.12}, "data": [5, 1, 4, 3]}]};
+  option.animation = false;          // 关掉入场动画，保证导出静态图/截图稳定
+  chart.setOption(option);
+  window.addEventListener('resize', function(){chart.resize();});
+</script></body></html>

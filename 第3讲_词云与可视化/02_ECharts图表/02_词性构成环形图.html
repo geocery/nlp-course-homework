@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>词性构成</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#fff;
+            font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+  #c{width:100vw;height:100vh}
+</style></head>
+<body><div id="c"></div>
+<script src="echarts.min.js"></script>
+<script>
+  var chart = echarts.init(document.getElementById('c'), null, {renderer:'canvas'});
+  var option = {"title": {"text": "词性构成：名词过半、动词占四分之一，形容词几乎为零", "subtext": "jieba.posseg 词性标注 · 共 1244 个词次", "left": "center", "textStyle": {"fontSize": 22}}, "tooltip": {"trigger": "item", "formatter": "{b}<br/>{c} 次（{d}%）"}, "legend": {"bottom": 12, "icon": "circle"}, "color": ["#1f3b73", "#d35400", "#b8336a", "#2f8f83", "#9aa5b1"], "series": [{"type": "pie", "radius": ["42%", "68%"], "center": ["50%", "52%"], "avoidLabelOverlap": true, "itemStyle": {"borderRadius": 8, "borderColor": "#fff", "borderWidth": 2}, "label": {"formatter": "{b}\n{d}%", "fontSize": 14}, "data": [{"name": "普通名词", "value": 536}, {"name": "动词", "value": 322}, {"name": "人物名", "value": 83}, {"name": "机构/地名", "value": 20}, {"name": "其他", "value": 283}]}]};
+  option.animation = false;          // 关掉入场动画，保证导出静态图/截图稳定
+  chart.setOption(option);
+  window.addEventListener('resize', function(){chart.resize();});
+</script></body></html>
